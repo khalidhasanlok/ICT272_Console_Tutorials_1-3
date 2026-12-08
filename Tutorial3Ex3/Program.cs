@@ -11,6 +11,7 @@ namespace Tutorial3Ex3
             Console.WriteLine(myNumbers.Max());  // largest value
             Console.WriteLine(myNumbers.Min());  // smallest value
             Console.WriteLine(myNumbers.Sum());  // sum of myNumbers
+            Console.WriteLine(myNumbers.Average()); // average value
             Console.ReadKey();
         }
     }

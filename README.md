@@ -12,3 +12,7 @@ This repository holds my C# console programs from ICT272 Tutorials 1–3:
 
 Open `ICT272_Tutorials_1-3.sln` in Visual Studio 2019, right-click a project, choose
 **Set as Startup Project**, then press **Ctrl+F5** to run it.
+
+## Change log
+- Added a shopping list total (Tutorial4Ex4) and division (AdditionCalculator).
+- Added Average() to Tutorial3Ex3.
