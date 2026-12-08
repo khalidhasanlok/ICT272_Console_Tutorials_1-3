@@ -28,6 +28,17 @@ namespace AdditionCalculator
             int product = a * b;
             Console.WriteLine("The product is: " + product);
 
+            // Change 2: division, with a check for dividing by zero
+            if (b != 0)
+            {
+                double quotient = (double)a / b;
+                Console.WriteLine("The quotient is: " + quotient);
+            }
+            else
+            {
+                Console.WriteLine("Cannot divide by zero.");
+            }
+
             Console.Read();
         }
     }

@@ -55,6 +55,18 @@ namespace Tutorial4Ex4
             {
                 p.DisplayProductInfo();
             }
+            Console.WriteLine("Total: $" + GetTotal());
+        }
+
+        // Change 1: work out the total price of the shopping list
+        public decimal GetTotal()
+        {
+            decimal total = 0;
+            foreach (Product p in Products)
+            {
+                total = total + p.Price;
+            }
+            return total;
         }
     }
 
